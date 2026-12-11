@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1492623034.svg)](https://doi.org/10.5281/zenodo.25091299)
 # CC-JEPA v32.2
 
 **A deterministic, hallucination-free 12-channel cognitive graph architecture.**
