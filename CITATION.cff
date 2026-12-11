@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CC-JEPA: A Deterministic 12-Channel Cognitive Graph Architecture (0-LLM, Pure CPU)"
+version: 32.2.0
+date-released: 2026-12-11
+authors:
+  - family-names: "Popov"
+    given-names: "Dmitrii"
+    orcid: ""
+license: AGPL-3.0
+repository-code: "https://github.com/Sazerex/cc-jepa-v32.2"
+abstract: >-
+  CC-JEPA v32.2 is a deterministic, hallucination-free 12-channel cognitive graph
+  architecture running on pure CPU without any generative LLM. It combines a
+  UD + case-frame extractor, a 12-channel causal graph with hyper-edges and
+  qualitative trend qualifiers, a 4-step ThinkingLoop with an AbductiveReasoner,
+  a CounterfactualSandbox, constructed (somatic) affect, a frozen DINOv2 vision
+  bridge, and a deterministic morphology-based verbalizer that explicitly
+  separates facts from hypotheses. On a 40-example golden benchmark across 8
+  domains it reaches Extractor-F1 = 0.656, Channel-Acc = 0.738, Trend-Acc = 0.786
+  and Fabrication-Rate = 0.000; centrality scales to 1,000,000 nodes in ~4 s
+  with < 500 MB RAM.
+keywords:
+  - cognitive architecture
+  - causal graph
+  - world model
+  - JEPA
+  - neuro-symbolic
+  - hallucination-free
+  - deterministic
+  - CPU-only
+  - thinking loop
+  - abduction

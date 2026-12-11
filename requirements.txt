@@ -1,0 +1,25 @@
+# CC-JEPA v32.2 — минимальные зависимости (Pure CPU, 0-LLM).
+#
+# Установка:
+#   pip install -r requirements.txt
+#   python -m spacy download ru_core_news_sm   # русская модель для UD-парсера
+#
+# Полный прогон (231+ тестов):  python run_all.py
+# Опционально (LLM-учитель):    Ollama на localhost:11434 (не pip-зависимость).
+
+# --- Ядро графового стека (обязательно) ---
+numpy>=1.24
+pymorphy3>=0.4
+spacy>=3.7
+
+# --- Зрение / аудио / энкодеры (CPU-инференс, замороженные модели) ---
+torch>=2.1
+transformers>=4.40
+Pillow>=10.0
+faster-whisper>=1.0
+# silero-vad подтягивается через torch.hub; альтернатива: onnxruntime
+
+# --- Вспомогательное ---
+requests>=2.31
+matplotlib>=3.7
+scikit-learn>=1.3
